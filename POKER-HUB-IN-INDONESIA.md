@@ -18,5 +18,5 @@ The possibilities are endless with Omaha. Online Omaha is a variant of Hold'em i
 
 `All poker games`
 
-It would take all day to talk about all the online poker games we offer at Full Tilt, that’s time you could spend more wisely by getting started on your Full Tilt poker odyssey today. But when you’re ready check our Poker Games page for the lowdown on all the poker games we offer.
+It would take all day to talk about all the online poker games we offer at Pokerceban, that’s time you could spend more wisely by getting started on your poker odyssey today. But when you’re ready check our Poker Games page for the lowdown on all the poker games we offer.
 
